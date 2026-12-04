@@ -1,0 +1,8 @@
+## Advent of code 2026
+### Day 1
+1. `node index.js input.txt`
+2. `node index.js ../1/input.txt`
+### Day 2
+`dotnet run Program.cs ../input.txt`
+### Day 3
+`g++ main.cpp && ./a.out ../input.txt`
