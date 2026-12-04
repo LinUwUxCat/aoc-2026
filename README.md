@@ -1,4 +1,4 @@
-## Advent of code 2026
+## Advent of code 2026.
 ### Day 1
 1. `node index.js input.txt`
 2. `node index.js ../1/input.txt`
