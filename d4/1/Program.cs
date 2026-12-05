@@ -1,6 +1,3 @@
-using System.Reflection.Metadata.Ecma335;
-using System.Text.RegularExpressions;
-
 if (args.Length < 1) return;
 
 string input = File.ReadAllText(args[0]);
