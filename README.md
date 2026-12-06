@@ -9,3 +9,6 @@
 ### Day 4
 Pretty happy i found out how to do that part 2\
 `dotnet run Program.cs ../input.txt`
+### Day 5
+1. `node index.js ../input.txt`
+2. `node --stack-size=65500 index.js ../input.txt`. Whoops!
